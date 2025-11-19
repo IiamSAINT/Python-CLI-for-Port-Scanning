@@ -46,6 +46,6 @@ The script also uses `argparse` so you can run it from the command line and pass
 Run it from your terminal like this:
 
 ```bash
-python port_scanner.py <ip> <start_port> <end_port>
+python scanner.py <ip> <start_port> <end_port>
 
 
